@@ -1,0 +1,759 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Dialog</class>
+ <widget class="QDialog" name="Dialog">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>760</width>
+    <height>760</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Dialog</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">QDialog {
+    background-color: #F8F4EE;
+}</string>
+  </property>
+  <widget class="QFrame" name="frame_reservation_popup">
+   <property name="geometry">
+    <rect>
+     <x>20</x>
+     <y>20</y>
+     <width>720</width>
+     <height>720</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">#frame_reservation_popup {
+    background-color: #FFFDF8;
+    border: 1px solid #C8A57E;
+    border-radius: 15px;
+}</string>
+   </property>
+   <property name="frameShape">
+    <enum>QFrame::Shape::StyledPanel</enum>
+   </property>
+   <property name="frameShadow">
+    <enum>QFrame::Shadow::Raised</enum>
+   </property>
+   <widget class="QFrame" name="frame_customer_lookup">
+    <property name="geometry">
+     <rect>
+      <x>30</x>
+      <y>80</y>
+      <width>330</width>
+      <height>300</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">#frame_customer_lookup {
+    background-color: #FFFFFF;
+    border: 1px solid #D8C3A5;
+    border-radius: 12px;
+}</string>
+    </property>
+    <property name="frameShape">
+     <enum>QFrame::Shape::StyledPanel</enum>
+    </property>
+    <property name="frameShadow">
+     <enum>QFrame::Shadow::Raised</enum>
+    </property>
+    <widget class="QLabel" name="label_2">
+     <property name="geometry">
+      <rect>
+       <x>20</x>
+       <y>15</y>
+       <width>150</width>
+       <height>30</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">QLabel {
+    color: #5A3218;
+    font-size: 11pt;
+    font-weight: bold;
+    border: none;
+    background: transparent;
+}</string>
+     </property>
+     <property name="text">
+      <string>고객 정보</string>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="pushButton_3">
+     <property name="geometry">
+      <rect>
+       <x>245</x>
+       <y>62</y>
+       <width>60</width>
+       <height>30</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">QPushButton {
+    background-color: #FFFFFF;
+    color: #8B5A2B;
+    border: 1px solid #8B5A2B;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+QPushButton:hover {
+    background-color: #F3E6D8;
+}</string>
+     </property>
+     <property name="text">
+      <string>고객조회</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_3">
+     <property name="geometry">
+      <rect>
+       <x>20</x>
+       <y>115</y>
+       <width>80</width>
+       <height>30</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">QLabel {
+    color: #5A3218;
+    font-size: 11pt;
+    font-weight: bold;
+    border: none;
+}</string>
+     </property>
+     <property name="text">
+      <string>성함</string>
+     </property>
+    </widget>
+    <widget class="QLineEdit" name="lineEdit_2">
+     <property name="geometry">
+      <rect>
+       <x>105</x>
+       <y>62</y>
+       <width>130</width>
+       <height>35</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">QLineEdit {
+    background-color: white;
+    border: 1px solid #C8A57E;
+    border-radius: 8px;
+    padding-left: 10px;
+    font-size: 10pt;
+    color: #3B2415;
+}
+
+QLineEdit[readOnly=&quot;true&quot;] {
+    background-color: #F5F3EF;
+    color: #666666;
+}</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_4">
+     <property name="geometry">
+      <rect>
+       <x>20</x>
+       <y>165</y>
+       <width>80</width>
+       <height>30</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">QLabel {
+    color: #5A3218;
+    font-size: 11pt;
+    font-weight: bold;
+    border: none;
+}</string>
+     </property>
+     <property name="text">
+      <string>연락처</string>
+     </property>
+    </widget>
+    <widget class="QLineEdit" name="lineEdit_3">
+     <property name="geometry">
+      <rect>
+       <x>105</x>
+       <y>112</y>
+       <width>200</width>
+       <height>35</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">QLineEdit {
+    background-color: white;
+    border: 1px solid #C8A57E;
+    border-radius: 8px;
+    padding-left: 10px;
+    font-size: 10pt;
+    color: #3B2415;
+}
+
+QLineEdit[readOnly=&quot;true&quot;] {
+    background-color: #F5F3EF;
+    color: #666666;
+}</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_8">
+     <property name="geometry">
+      <rect>
+       <x>20</x>
+       <y>65</y>
+       <width>80</width>
+       <height>30</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">QLabel {
+    color: #5A3218;
+    font-size: 11pt;
+    font-weight: bold;
+    border: none;
+}</string>
+     </property>
+     <property name="text">
+      <string>고객번호</string>
+     </property>
+    </widget>
+    <widget class="QLineEdit" name="lineEdit_4">
+     <property name="geometry">
+      <rect>
+       <x>105</x>
+       <y>162</y>
+       <width>200</width>
+       <height>35</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">QLineEdit {
+    background-color: white;
+    border: 1px solid #C8A57E;
+    border-radius: 8px;
+    padding-left: 10px;
+    font-size: 10pt;
+    color: #3B2415;
+}
+
+QLineEdit[readOnly=&quot;true&quot;] {
+    background-color: #F5F3EF;
+    color: #666666;
+}</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_5">
+     <property name="geometry">
+      <rect>
+       <x>20</x>
+       <y>215</y>
+       <width>80</width>
+       <height>30</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">QLabel {
+    color: #5A3218;
+    font-size: 11pt;
+    font-weight: bold;
+    border: none;
+}</string>
+     </property>
+     <property name="text">
+      <string>이메일</string>
+     </property>
+    </widget>
+    <widget class="QLineEdit" name="lineEdit_5">
+     <property name="geometry">
+      <rect>
+       <x>105</x>
+       <y>212</y>
+       <width>200</width>
+       <height>35</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">QLineEdit {
+    background-color: white;
+    border: 1px solid #C8A57E;
+    border-radius: 8px;
+    padding-left: 10px;
+    font-size: 10pt;
+    color: #3B2415;
+}
+
+QLineEdit[readOnly=&quot;true&quot;] {
+    background-color: #F5F3EF;
+    color: #666666;
+}</string>
+     </property>
+    </widget>
+   </widget>
+   <widget class="QFrame" name="frame_reservation_input">
+    <property name="geometry">
+     <rect>
+      <x>380</x>
+      <y>80</y>
+      <width>310</width>
+      <height>300</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">#frame_reservation_input {
+    background-color: #FFFFFF;
+    border: 1px solid #D8C3A5;
+    border-radius: 12px;
+}
+</string>
+    </property>
+    <property name="frameShape">
+     <enum>QFrame::Shape::StyledPanel</enum>
+    </property>
+    <property name="frameShadow">
+     <enum>QFrame::Shadow::Raised</enum>
+    </property>
+    <widget class="QLabel" name="label_6">
+     <property name="geometry">
+      <rect>
+       <x>20</x>
+       <y>65</y>
+       <width>80</width>
+       <height>30</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">QLabel {
+    color: #5A3218;
+    font-size: 11pt;
+    font-weight: bold;
+    border: none;
+}</string>
+     </property>
+     <property name="text">
+      <string>객실타입</string>
+     </property>
+    </widget>
+    <widget class="QComboBox" name="comboBox">
+     <property name="geometry">
+      <rect>
+       <x>115</x>
+       <y>62</y>
+       <width>160</width>
+       <height>35</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">background-color: white;
+    border: 1px solid #C8A57E;
+    border-radius: 8px;
+    padding-left: 8px;
+    font-size: 10pt;
+    color: #3B2415;
+</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_7">
+     <property name="geometry">
+      <rect>
+       <x>320</x>
+       <y>25</y>
+       <width>80</width>
+       <height>30</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">QLabel {
+    color: #5A3218;
+    font-size: 11pt;
+    font-weight: bold;
+    border: none;
+}</string>
+     </property>
+     <property name="text">
+      <string>체크인</string>
+     </property>
+    </widget>
+    <widget class="QComboBox" name="comboBox_2">
+     <property name="geometry">
+      <rect>
+       <x>400</x>
+       <y>22</y>
+       <width>160</width>
+       <height>35</height>
+      </rect>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_9">
+     <property name="geometry">
+      <rect>
+       <x>20</x>
+       <y>15</y>
+       <width>150</width>
+       <height>30</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">QLabel {
+    color: #5A3218;
+    font-size: 11pt;
+    font-weight: bold;
+    border: none;
+    background: transparent;
+}</string>
+     </property>
+     <property name="text">
+      <string>예약 정보</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_10">
+     <property name="geometry">
+      <rect>
+       <x>20</x>
+       <y>115</y>
+       <width>80</width>
+       <height>30</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">QLabel {
+    color: #5A3218;
+    font-size: 11pt;
+    font-weight: bold;
+    border: none;
+}</string>
+     </property>
+     <property name="text">
+      <string>체크인</string>
+     </property>
+    </widget>
+    <widget class="QDateEdit" name="dateEdit">
+     <property name="geometry">
+      <rect>
+       <x>115</x>
+       <y>112</y>
+       <width>160</width>
+       <height>35</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">background-color: white;
+    border: 1px solid #C8A57E;
+    border-radius: 8px;
+    padding-left: 8px;
+    font-size: 10pt;
+    color: #3B2415;
+}</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_11">
+     <property name="geometry">
+      <rect>
+       <x>20</x>
+       <y>165</y>
+       <width>80</width>
+       <height>30</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">QLabel {
+    color: #5A3218;
+    font-size: 11pt;
+    font-weight: bold;
+    border: none;
+}</string>
+     </property>
+     <property name="text">
+      <string>체크아웃</string>
+     </property>
+    </widget>
+    <widget class="QDateEdit" name="dateEdit_2">
+     <property name="geometry">
+      <rect>
+       <x>115</x>
+       <y>162</y>
+       <width>160</width>
+       <height>35</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">background-color: white;
+    border: 1px solid #C8A57E;
+    border-radius: 8px;
+    padding-left: 8px;
+    font-size: 10pt;
+    color: #3B2415;
+}</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_12">
+     <property name="geometry">
+      <rect>
+       <x>20</x>
+       <y>165</y>
+       <width>80</width>
+       <height>30</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">QLabel {
+    color: #5A3218;
+    font-size: 11pt;
+    font-weight: bold;
+    border: none;
+}</string>
+     </property>
+     <property name="text">
+      <string>체크아웃</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_13">
+     <property name="geometry">
+      <rect>
+       <x>20</x>
+       <y>215</y>
+       <width>80</width>
+       <height>30</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">QLabel {
+    color: #5A3218;
+    font-size: 11pt;
+    font-weight: bold;
+    border: none;
+}</string>
+     </property>
+     <property name="text">
+      <string>숙박일수</string>
+     </property>
+    </widget>
+    <widget class="QLineEdit" name="lineEdit_6">
+     <property name="geometry">
+      <rect>
+       <x>115</x>
+       <y>212</y>
+       <width>160</width>
+       <height>35</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">QLineEdit {
+    background-color: white;
+    border: 1px solid #C8A57E;
+    border-radius: 8px;
+    padding-left: 10px;
+    font-size: 10pt;
+    color: #3B2415;
+}
+
+QLineEdit[readOnly=&quot;true&quot;] {
+    background-color: #F5F3EF;
+    color: #666666;
+}</string>
+     </property>
+    </widget>
+   </widget>
+   <widget class="QFrame" name="frame_internal_memo">
+    <property name="geometry">
+     <rect>
+      <x>30</x>
+      <y>565</y>
+      <width>660</width>
+      <height>80</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">#frame_internal_memo {
+    background-color: #FFFFFF;
+    border: 1px solid #D8C3A5;
+    border-radius: 12px;
+}</string>
+    </property>
+    <property name="frameShape">
+     <enum>QFrame::Shape::StyledPanel</enum>
+    </property>
+    <property name="frameShadow">
+     <enum>QFrame::Shadow::Raised</enum>
+    </property>
+    <widget class="QLabel" name="label_21">
+     <property name="geometry">
+      <rect>
+       <x>20</x>
+       <y>20</y>
+       <width>100</width>
+       <height>30</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">QLabel {
+    color: #5A3218;
+    font-size: 11pt;
+    font-weight: bold;
+    border: none;
+    background: transparent;
+}</string>
+     </property>
+     <property name="text">
+      <string>Memo</string>
+     </property>
+    </widget>
+    <widget class="QTextEdit" name="textEdit">
+     <property name="geometry">
+      <rect>
+       <x>130</x>
+       <y>10</y>
+       <width>510</width>
+       <height>50</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">QTextEdit {
+    background-color: white;
+    border: 1px solid #C8A57E;
+    border-radius: 8px;
+    padding: 5px;
+}</string>
+     </property>
+    </widget>
+   </widget>
+   <widget class="QLabel" name="label">
+    <property name="geometry">
+     <rect>
+      <x>305</x>
+      <y>20</y>
+      <width>140</width>
+      <height>40</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QLabel {
+    color: #6B3F1D;
+    font-size: 18pt;
+    font-weight: bold;
+    border: none;
+    background: transparent;
+}</string>
+    </property>
+    <property name="text">
+     <string>예약 등록</string>
+    </property>
+    <property name="alignment">
+     <set>Qt::AlignmentFlag::AlignCenter</set>
+    </property>
+   </widget>
+   <widget class="QFrame" name="frame_reservation_memo_2">
+    <property name="geometry">
+     <rect>
+      <x>30</x>
+      <y>395</y>
+      <width>660</width>
+      <height>150</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QFrame {
+    background-color: white;
+    border: 1px solid #D8C3A5;
+    border-radius: 12px;
+}</string>
+    </property>
+    <property name="frameShape">
+     <enum>QFrame::Shape::StyledPanel</enum>
+    </property>
+    <property name="frameShadow">
+     <enum>QFrame::Shadow::Raised</enum>
+    </property>
+    <widget class="QLabel" name="label_14">
+     <property name="geometry">
+      <rect>
+       <x>20</x>
+       <y>10</y>
+       <width>160</width>
+       <height>30</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">QLabel {
+    color: #5A3218;
+    font-size: 11pt;
+    font-weight: bold;
+    border: none;
+    background: transparent;
+}</string>
+     </property>
+     <property name="text">
+      <string>일자별 RATE 입력</string>
+     </property>
+    </widget>
+    <widget class="QTableView" name="tableView">
+     <property name="geometry">
+      <rect>
+       <x>20</x>
+       <y>40</y>
+       <width>620</width>
+       <height>95</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">QTableWidget {
+    background-color: white;
+    border: 1px solid #C8A57E;
+    border-radius: 8px;
+    gridline-color: #E5D3BF;
+    selection-background-color: #D7B899;
+    selection-color: black;
+    font-size: 10pt;
+}
+
+QHeaderView::section {
+    background-color: #8B5A2B;
+    color: white;
+    padding: 5px;
+    border: none;
+    font-weight: bold;
+}</string>
+     </property>
+    </widget>
+   </widget>
+   <widget class="QPushButton" name="pushButton">
+    <property name="geometry">
+     <rect>
+      <x>300</x>
+      <y>665</y>
+      <width>140</width>
+      <height>42</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton {
+    background-color: #8B5A2B;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 11pt;
+    font-weight: bold;
+}
+
+QPushButton:hover {
+    background-color: #6B3F1D;
+}
+
+QPushButton:pressed {
+    background-color: #4A2A12;
+}</string>
+    </property>
+    <property name="text">
+     <string>등록</string>
+    </property>
+   </widget>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

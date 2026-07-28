@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.qtcreator/
+.idea/
+*.autosave
+*.autosave.bin
+*.zip
+.env
